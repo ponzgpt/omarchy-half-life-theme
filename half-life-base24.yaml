@@ -1,0 +1,31 @@
+system: "base24"
+name: "Half-Life"
+slug: "half-life"
+author: "Javier Ponz"
+variant: "dark"
+
+palette:
+  base00: "#120D08" # default background
+  base01: "#1F160D" # lighter background
+  base02: "#3A2610" # selection background
+  base03: "#7A5A30" # comments / muted
+  base04: "#A87020" # dark foreground
+  base05: "#FFC766" # default foreground
+  base06: "#FFD999" # light foreground
+  base07: "#FFE9C2" # lightest foreground
+  base08: "#FF4A2E" # red
+  base09: "#FB7E14" # orange
+  base0A: "#FFD24A" # yellow
+  base0B: "#8FC24F" # green
+  base0C: "#4FB3A8" # cyan
+  base0D: "#4A86B8" # blue
+  base0E: "#C06A8E" # magenta
+  base0F: "#8A5A2B" # brown
+  base10: "#0C0805" # darker background
+  base11: "#070403" # darkest background
+  base12: "#FF7355" # bright red
+  base13: "#FFE27A" # bright yellow
+  base14: "#B4E070" # bright green
+  base15: "#7FD6CA" # bright cyan
+  base16: "#78AEDB" # bright blue
+  base17: "#DF8FB0" # bright magenta
