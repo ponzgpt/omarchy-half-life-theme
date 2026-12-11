@@ -1,7 +1,7 @@
-# Half-Life 1: ámbar de HUD sobre negro cálido.
-# Verificado: el color por defecto del HUD es hud_color "255 160 0" (#FFA000). No existe un «naranja oficial» más allá de ése.
-# Naranja del logotipo (lambda) del material de marketing: ~#FB7E14 / #F37B21 (medido en redibujos vectoriales del logotipo; aproximado).
-# El resto (negros cálidos, rojos, verdes, azules…) es interpretación para terminal.
+# Half-Life 1: HUD amber on warm black.
+# Verified: the default HUD colour is hud_color "255 160 0" (#FFA000). There is no "official orange" beyond that one.
+# Orange of the logo (lambda) in the marketing material: ~#FB7E14 / #F37B21 (measured from vector redraws of the logo; approximate).
+# The rest (warm blacks, reds, greens, blues…) is an interpretation for the terminal.
 mode = "dark"
 
 accent = "#ffa000"
