@@ -28,7 +28,7 @@ Two original 4K (`3840×2160`) plates: a suit HUD (health, suit, ammo, pickup hi
 Install directly from GitHub on Omarchy 4.5+:
 
 ```bash
-omarchy theme install https://github.com/ponzgpt/omarchy-half-life-theme
+omarchy theme install https://github.com/javierponz/omarchy-half-life-theme
 ```
 
 ## Provenance
